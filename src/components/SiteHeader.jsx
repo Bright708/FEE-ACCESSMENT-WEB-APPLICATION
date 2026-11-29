@@ -24,7 +24,7 @@ export default function SiteHeader({ masthead = 'large' }) {
   const styles = mastheadStyles[masthead]
 
   return (
-    <header>
+    <header className="print:hidden">
       <div className="flex flex-wrap justify-between gap-x-6 gap-y-2 border-b border-ink py-3.5 text-[13px] text-ink-muted">
         <TodayLine />
         <nav aria-label="Main">

@@ -9,6 +9,7 @@
   --color-accent: #13294b;
   --color-accent-hover: #0b1a33;
   --color-white: #ffffff;
+  --color-alert: #8a1c1c;
 
   --font-serif: 'Newsreader Variable', Georgia, 'Times New Roman', serif;
   --font-sans: 'Public Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -28,5 +29,17 @@
   :focus-visible {
     outline: 3px solid var(--color-accent);
     outline-offset: 3px;
+  }
+}
+
+/* "Download PDF" prints only the letter; everything else carries print:hidden. */
+@media print {
+  @page {
+    size: A4;
+    margin: 2cm;
+  }
+
+  body {
+    background: #fff;
   }
 }
