@@ -1,10 +1,10 @@
-import Kicker from './Kicker.jsx'
+import Kicker from "./Kicker.jsx";
 
 const paragraphs = [
-  'Fee reports carry no names. Receipts you upload are visible only to you, as your own proof.',
+  "Fee reports carry no names. You attach receipts to your own email; we never see them.",
   "A hostel's averages appear only after five students have reported, so no single fee can be traced back.",
-  'Your letter is put together on your own phone and is never stored with your name.',
-]
+  "Your letter is put together on your own phone and is never stored with your name.",
+];
 
 export default function PrivacyNote() {
   return (
@@ -29,5 +29,5 @@ export default function PrivacyNote() {
         ))}
       </div>
     </section>
-  )
+  );
 }
